@@ -1,0 +1,257 @@
+* {
+        margin: 0px ;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background-color: #f9f9f9;
+        color: #333;
+        line-height: 1.6;
+        margin: 0px 20px;
+
+      }
+
+
+
+      header {
+        background-color: #fff;
+        padding: 15px 5%;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-left: 48px;
+      }
+
+      .logo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #000000;
+        text-transform: uppercase;
+      }
+
+      .logo-img {
+        height: 40px;
+        width: auto;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        padding-right: 40px;
+      }
+
+      nav ul li {
+        margin: 0 15px;
+        margin-left: 40px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: #f86706;
+      }
+
+
+      Fruits {
+        width: 80%;
+        margin: auto;
+        padding: 20px 0;
+        
+    }
+
+    h1 {
+        margin-top: 20px;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .subtitle {
+        text-align: center;
+        color: #555;
+        margin-bottom: 40px;
+    }
+
+    .fruit-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 50px;
+    }
+
+    .fruit-text {
+        width: 50%;
+        margin-left: 130px;
+    }
+
+    .fruit-text h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .fruit-text p {
+        color: #555;
+        line-height: 1.5;
+    }
+
+    .buy-btn {
+        background-color: black;
+        color: white;
+        padding: 10px 20px;
+        margin-top: 15px;
+        border-radius: 5px;
+        display: inline-block;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .buy-btn:hover {
+        background-color: #f86706;
+    }
+
+    .fruit-img {
+        width: 310px;
+    }
+
+    .fruit-img img {
+        width: 80%;
+        height: auto;
+    }
+    .fruit-img1 {
+        width: 150px;
+        margin-right: 100px;
+    }
+
+    .fruit-img1 img {
+        width: 80%;
+        height: auto;
+    }
+
+/*start Footer */
+       body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        .footer-container {
+            background-color: #fff;
+            padding: 50px 10%;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 200px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .footer-column p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            background-color:#f8f8f8;
+            color: #fff;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+
+        .social-icons a:hover {
+            background-color: #ff6a00;
+        }
+
+        .subscribe-form {
+            margin-top: 20px;
+        }
+
+        .subscribe-form input[type="email"] {
+            width: calc(100% - 100px);
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .subscribe-form button {
+            background-color: #ff6a00;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .subscribe-form button:hover{
+            background-color: black;
+            transition: 0.3s;
+
+        }
+
+        .copyright {
+            background-color: #f0f0f0;
+            text-align: center;
+            padding: 20px 10%;
+            font-size: 14px;
+            color: #888;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            .footer-content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-column {
+                text-align: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+            }
+            .subscribe-form input[type="email"] {
+                width: 100%;
+            }
+        }
